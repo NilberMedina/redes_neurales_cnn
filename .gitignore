@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dataset y resultados generados
+data/**
+!data/README.md
+artifacts/**
+!artifacts/.gitkeep

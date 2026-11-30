@@ -1,0 +1,12 @@
+{
+  "train_dir": "data/train",
+  "test_dir": "data/test",
+  "image_width": 128,
+  "image_height": 128,
+  "batch_size": 32,
+  "epochs": 20,
+  "validation_split": 0.2,
+  "seed": 42,
+  "learning_rate": 0.001,
+  "model_dir": "artifacts"
+}

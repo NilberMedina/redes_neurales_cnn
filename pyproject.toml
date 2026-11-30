@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clasificador-cnn-imagenes"
+version = "0.2.0"
+description = "Clasificador de imágenes académico con TensorFlow y una CNN"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "tensorflow>=2.13",
+]
+
+[project.scripts]
+cnn-entrenar = "red_imagen.train:main"
+cnn-entrenar-cifar10 = "red_imagen.train_cifar10:main"
+cnn-evaluar = "red_imagen.evaluate:main"
+cnn-predecir = "red_imagen.predict:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
